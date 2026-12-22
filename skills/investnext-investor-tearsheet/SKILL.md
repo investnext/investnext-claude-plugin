@@ -85,7 +85,7 @@ Map each to the example's primitives (`.brand-bar`, `.head`, `.snap-stats`, `.ca
 - **Metrics as returned.** `irr` and `equity_multiple` come from InvestNext cashflows. −100% IRR is the engine result when there are no return cashflows; a 0.10x multiple on an open position is realized distributions ÷ paid-in, not a NAV multiple. Show the number. One summary bullet may explain remaining capital account so a GP is not surprised — never hide the cell. Demo / showcase books often look like this on purpose.
 - **Brand:** `investnext-report-render` — type, color, money, dates, logomark, light page. Do not restyle here.
 - **Dates** `DD Mmm YYYY`. Drop minute-level timestamps.
-- **Money:** ≥$1B `$X.XB`, ≥$1M `$X.XM`, ≥$1k `$XXk` (or `$XXX,XXX` under $1M if the table is a holdings ledger), else `$X`. Trim `.0`. Never `$0`. Don't sum mixed currencies.
+- **Money:** ≥$1B `$1.2B`, ≥$1M `$3.4M`, ≥$1k `$45k` (or `$450,000` under $1M if the table is a holdings ledger), else `$900`. Trim `.0`. Never `$0`. Don't sum mixed currencies.
 - **No internal IDs** in the rendered page. No "InvestNext" as a cited source.
 - **No links** on InvestNext objects (no app URLs on MCP). Email and website as plain text. A note that is only a URL still counts as a stub — omit it.
 - Spell out **InvestNext**.

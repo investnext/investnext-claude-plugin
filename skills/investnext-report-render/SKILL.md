@@ -14,7 +14,7 @@ Two principles:
 1. **Examples drive layout; this skill drives the invariants.** Match the reference render for the report type. Then apply the conventions below (semantic color, money, dates, light page, no empty states).
 2. **The body is authored once.** Same markup for a file. Do not publish a claude.ai artifact for static reports (tearsheet, status report, equity housekeeping, communications roster, statements, one-pagers). Artifact exceptions: property report studio and investor portal demo — those consumer skills say so.
 
-If this session has no `investnext:investnext-report-render` in the skill list, **keep going**: read this `SKILL.md`, `references/tokens.css.txt`, and `references/report.css.txt` from the plugin folder (`skills/investnext-report-render/`). Desktop / Cowork local installs often omit the plugin namespace.
+If this session has no `investnext:investnext-report-render` in the skill list, **keep going**: read this `SKILL.md`, `references/tokens.css.txt`, and `references/report.css.txt` from the plugin folder (`skills/investnext-report-render/`).
 
 Reference files end in `.txt` because the plugin directory only accepts text, Markdown, JSON, YAML and raster images. The content is plain CSS, HTML or SVG: drop the `.txt` when you reason about the file type, and never ship a `.txt` file as the deliverable.
 
@@ -22,7 +22,7 @@ Reference files end in `.txt` because the plugin directory only accepts text, Ma
 
 Apply this design system to any shareable / print collateral built from InvestNext data **unless the user asks otherwise**.
 
-**Apply** when they want a kept file or page: report, PDF, HTML, statement, one-pager, fact sheet, brief, briefing, snapshot, leave-behind, packet, print, export, download, share.
+**Apply** when they want a kept file or page: report, PDF, HTML, statement, one-pager, fact sheet, brief, briefing, snapshot, leave-behind, packet, print, export, share.
 
 **Do not apply** to a short in-chat answer (a number, a yes/no, a small markdown table they did not ask to export).
 
@@ -85,7 +85,7 @@ Do **not** publish a claude.ai artifact for these reports (including generic sta
 - **Color:** text `grey-900` / `grey-300`; rules `grey-50`; fills `grey-25` / `primary-25`. Text-safe greys are 900–300; 200 and lighter are fill only. Warning **ink** is `#916200` (`--in-warning-ink`), not raw `--in-warning-600` yellow. Success `#19b0a0`. Destructive `#e6024e`.
 - **Chrome:** InvestNext logomark + wordmark left; `Report type · DD Mmm YYYY` muted right. Flat white page, max-width 880px. No outer shadow.
 - **Dates:** `DD Mmm YYYY`.
-- **Money:** ≥$1B `$X.XB`, ≥$1M `$X.XM`, ≥$1k `$XXk` (or `$XXX,XXX` under $1M in a ledger table), else `$X`. Trim `.0`. Never `$0`. Do not sum mixed currencies. MCP money is already major units — do not divide by 100.
+- **Money:** ≥$1B `$1.2B`, ≥$1M `$3.4M`, ≥$1k `$45k` (or `$450,000` under $1M in a ledger table), else `$900`. Trim `.0`. Never `$0`. Do not sum mixed currencies. MCP money is already major units — do not divide by 100.
 - **Empty:** omit the row, tile, or section. Never "N/A", "None on file", or a bare dash.
 - **No internal IDs** on the page. Spell out **InvestNext**. Never cite InvestNext / "the connector" as a source. Footnote only non–InvestNext sources; if everything came from InvestNext, omit the footnote.
 - **No links** on InvestNext objects. Email and website as plain text.
