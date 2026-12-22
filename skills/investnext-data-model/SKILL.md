@@ -9,7 +9,7 @@ InvestNext is the capital raising and investor management platform used by real 
 
 Inspect the InvestNext connector's tool list at the start of a session. Tool names may be `list_contacts` / `get_contact` or carry a server prefix. Map tools to the resources below; if a name is missing, say so instead of guessing.
 
-If `investnext:investnext-data-model` is not in the session skill list, still follow this file. Desktop / Cowork local installs often omit the plugin namespace; reading `SKILL.md` from the plugin folder is enough.
+If `investnext:investnext-data-model` is not in the session skill list, still follow this file. Reading `SKILL.md` from the plugin folder is enough.
 
 ## Core objects
 

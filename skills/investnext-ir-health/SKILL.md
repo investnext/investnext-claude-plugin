@@ -68,7 +68,7 @@ Map each to the example's primitives (`.brand-bar`, `.head`, `.snap-stats`, `.ca
 - **Probe, don't fabricate.** Missing data → ask or omit.
 - **Brand:** `investnext-report-render` — type, color, money, dates, logomark, light page. Do not restyle here.
 - **Dates** `DD Mmm YYYY`.
-- **Money:** ≥$1B `$X.XB`, ≥$1M `$X.XM`, ≥$1k `$XXk` (or `$XXX,XXX` under $1M in a ledger table), else `$X`. Trim `.0`. Never `$0`.
+- **Money:** ≥$1B `$1.2B`, ≥$1M `$3.4M`, ≥$1k `$45k` (or `$450,000` under $1M in a ledger table), else `$900`. Trim `.0`. Never `$0`.
 - **No internal IDs** on the page.
 - Spell out **InvestNext**.
 

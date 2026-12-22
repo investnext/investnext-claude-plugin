@@ -15,26 +15,9 @@ InvestNext MCP is a paid add-on. If Claude reports that access was denied, see [
 
 Reports are written as one HTML file under `outputs/`. Print the file to make a PDF.
 
-## Install
+## Setup
 
-### Claude Code
-
-```
-/plugin install investnext --marketplace investnext/investnext-claude-plugin
-```
-
-Or from your shell:
-
-```
-claude plugin marketplace add investnext/investnext-claude-plugin
-claude plugin install investnext@investnext
-```
-
-Then run `/mcp` and authenticate the `plugin:investnext:investnext` server with your InvestNext account.
-
-### claude.ai and Cowork
-
-Go to **Customize > Plugins > Add > Add marketplace** and enter `investnext/investnext-claude-plugin`, then install **InvestNext** and connect the bundled connector from the plugin's **Connectors** tab.
+See [Connecting InvestNext MCP to Claude](https://support.investnext.com/en/articles/17221309-connecting-investnext-mcp-to-claude) for setup steps.
 
 ## Try it
 
@@ -42,16 +25,6 @@ Go to **Customize > Plugins > Add > Add marketplace** and enter `investnext/inve
 - "How's the [raise] going?"
 - "Run the Friday equity housekeeping checklist."
 - "Which investors on [deal] aren't on our HubSpot list?"
-
-## Development
-
-Validate before pushing:
-
-```
-claude plugin validate . --strict
-```
-
-Load a working copy for one session with `claude --plugin-dir .`.
 
 ## Privacy
 
